@@ -1,0 +1,126 @@
+@font-face {
+    font-family:"outfit" ;
+    src: url(assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Young-serif" ;
+    src: url(assets/fonts/young-serif/YoungSerif-Regular.ttf);
+    font-style: normal;
+}
+
+body {
+    background-color: hsl(30, 54%, 90%);
+    
+}
+
+.main-container {
+    margin-left: auto;
+    margin-right: auto ; 
+    width: 60%;
+    background-color: hsl(0, 0%, 100%) ;
+    border-radius: 20px;
+}
+
+p {
+    font-size:16px ;
+    
+    font-family: "outfit";
+    
+}
+.div-img {
+    padding-top: 30px ;
+}
+.image {
+    
+    display: block; 
+    margin: auto;
+    
+    width:100% ;
+    border-radius: 30px;
+}
+
+
+main {
+    margin-top:50px ;
+    margin-left: auto;
+    margin-right: auto ; 
+    width: 90%;
+    margin-bottom:50px ;
+}
+h1 , p {
+    
+    margin-right: auto;
+    margin-left: auto;
+    text-align: justify;
+}
+
+h1 {
+    font-family: "Young-serif" ;
+} 
+
+
+.preparation {
+    margin-right: auto;
+    margin-left: auto;
+    background-color: hsl(330, 100%, 98%);
+    border-radius: 15px;
+    width:90% ;
+
+  
+}
+
+.preparation p {
+    padding-top :15px ;
+    margin-left: 20px;
+    color: hsl(332, 51%, 32%) ;
+    font-weight: bold;
+}
+
+
+h2 {
+    color:  hsl(14, 45%, 36%);
+    font-family: "Young-serif" ;
+}
+ul {
+    padding-bottom: 15px;
+}
+li::marker{
+    color: rgb(192, 143, 143);
+    
+}
+
+li {
+    font-size:16px ;
+    
+    font-family: "outfit";
+    padding-left: 15px;
+    text-align: justify;
+    padding-bottom: 15px;
+   
+
+}
+
+
+.nutritions {
+    display: block;
+}
+
+.nutrition {
+    display: inline-block;
+    width: 50%;
+    text-indent: 30px;
+}
+
+.quantity {
+    display: inline-block;
+    width: 50%;
+    color:  hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+
+
+hr {
+    border: 0.1px  solid #d3d3d3;
+}
